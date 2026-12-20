@@ -88,6 +88,6 @@
 <br>
 
 <p align="center">
-  <img src="assets/logo-light.png" alt="sumar." width="120"><br>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.png"><img src="assets/logo-light.png" alt="sumar." width="120"></picture><br>
   <sub>© Razvan Lupu. All rights reserved.</sub>
 </p>
