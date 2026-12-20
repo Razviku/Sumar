@@ -14,12 +14,13 @@
 
 <p align="center">
   <a href="https://sumar-ro-k7m2q.azurewebsites.net/app/"><img src="https://img.shields.io/badge/Try%20Sumar-free%20in%20your%20browser-5B7BFF?style=for-the-badge" alt="Try Sumar free in your browser" /></a>
+  <a href="https://github.com/Razviku/sumar/releases/latest"><img src="https://img.shields.io/badge/Download-for%20Windows-2EA44F?style=for-the-badge" alt="Download for Windows" /></a>
   <a href="https://sumar-ro-k7m2q.azurewebsites.net"><img src="https://img.shields.io/badge/Website-sumar-1A1D23?style=for-the-badge" alt="Website" /></a>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Web-available-2EA44F?style=flat-square" alt="Web" />
-  <img src="https://img.shields.io/badge/Windows-coming%20soon-5B7BFF?style=flat-square" alt="Windows" />
+  <a href="https://github.com/Razviku/sumar/releases/latest"><img src="https://img.shields.io/badge/Windows-download-2EA44F?style=flat-square" alt="Windows" /></a>
   <img src="https://img.shields.io/badge/iPhone%20%26%20Android-coming%20soon-5B7BFF?style=flat-square" alt="iPhone and Android" />
   <img src="https://img.shields.io/badge/Languages-English%20%7C%20Română-1A1D23?style=flat-square" alt="English and Romanian" />
 </p>
@@ -75,7 +76,7 @@
 | | |
 |---|---|
 | 🌐 **Browser** | [Open Sumar](https://sumar-ro-k7m2q.azurewebsites.net/app/), nothing to install |
-| 🪟 **Windows** | Coming soon, under [Releases](../../releases) |
+| 🪟 **Windows 10 / 11** | [Download the installer](https://github.com/Razviku/sumar/releases/latest) (Sumar-Setup.exe). If Windows says "Windows protected your PC", click **More info**, then **Run anyway**. |
 | 📱 **iPhone and Android** | Coming soon |
 
 ## 💎 Free and Pro
