@@ -19,6 +19,10 @@
 </p>
 
 <p align="center">
+  <a href="https://ko-fi.com/sumar"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support Sumar on Ko-fi" height="40" /></a>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Web-available-2EA44F?style=flat-square" alt="Web" />
   <a href="https://github.com/Razviku/sumar/releases/latest"><img src="https://img.shields.io/badge/Windows-download-2EA44F?style=flat-square" alt="Windows" /></a>
   <img src="https://img.shields.io/badge/iPhone%20%26%20Android-coming%20soon-5B7BFF?style=flat-square" alt="iPhone and Android" />
@@ -85,6 +89,14 @@
 |---|---|
 | 3 new documents a day | Unlimited documents |
 | Going deeper, questions and sharing always free | Everything in Free |
+
+## ☕ Support Sumar
+
+Sumar is built by one person in Romania and stays free for 3 documents a day. The first goal is **AI Cloud**, so anyone can summarize documents in the browser with nothing to install.
+
+<p align="center">
+  <a href="https://ko-fi.com/sumar"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support Sumar on Ko-fi" /></a>
+</p>
 
 <br>
 
