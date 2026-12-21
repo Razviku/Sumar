@@ -16,7 +16,10 @@
   <a href="https://sumar-ro-k7m2q.azurewebsites.net/app/"><img src="https://img.shields.io/badge/Try%20Sumar-free%20in%20your%20browser-5B7BFF?style=for-the-badge" alt="Try Sumar free in your browser" /></a>
   <a href="https://github.com/Razviku/sumar/releases/latest"><img src="https://img.shields.io/badge/Download-for%20Windows-2EA44F?style=for-the-badge" alt="Download for Windows" /></a>
   <a href="https://sumar-ro-k7m2q.azurewebsites.net"><img src="https://img.shields.io/badge/Website-sumar-1A1D23?style=for-the-badge" alt="Website" /></a>
-  <a href="https://ko-fi.com/sumar"><img src="https://img.shields.io/badge/Support-on%20Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Support Sumar on Ko-fi" /></a>
+</p>
+
+<p align="center">
+  <a href="https://ko-fi.com/sumar"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support Sumar on Ko-fi" height="40" /></a>
 </p>
 
 <p align="center">
